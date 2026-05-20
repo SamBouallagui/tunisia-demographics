@@ -27,6 +27,13 @@ export default function Home() {
       <header className="relative overflow-hidden bg-gradient-to-r from-blue-900 via-blue-800 to-indigo-900 text-white">
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
           <div className="text-center">
+            <div className="flex justify-center mb-6">
+              <img
+                src="/WhatsApp Image 2026-05-20 at 5.31.51 PM.jpeg"
+                alt="ESAT University Logo"
+                className="h-24 w-auto object-contain"
+              />
+            </div>
             <div className="inline-flex items-center px-4 py-2 rounded-full bg-blue-700/50 backdrop-blur-sm mb-6">
               <svg
                 className="w-5 h-5 mr-2"
